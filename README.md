@@ -37,8 +37,7 @@ working software and documenting what I learn along the way.
 More projects: [DSA using C++](https://github.com/N1kh1lKumar/DSA-USING-CPP-COLLEGE-) ·
 [CGPA Calculator](https://github.com/N1kh1lKumar/CGPA-calculator) ·
 [Sudoku Solver](https://github.com/N1kh1lKumar/Sudoku_Solver) ·
-[Banking System](https://github.com/N1kh1lKumar/Banking-System_Management) ·
-[Competitive Programming Journey](https://github.com/N1kh1lKumar/Competitive-Programming-journey)
+[Banking System](https://github.com/N1kh1lKumar/Banking-System_Management)
 
 ## Technical toolkit
 
