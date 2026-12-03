@@ -32,10 +32,10 @@ working software and documenting what I learn along the way.
 | [Switchly](https://github.com/N1kh1lKumar/Switchly-) | A multi-tenant feature flag platform with Java/Spring Boot, PostgreSQL, Redis, React, a client SDK, targeting, and an AI-assisted flag workflow |
 | [Shortly](https://github.com/N1kh1lKumar/shortly) | A deployed URL shortener built with Java, Spring Boot, and PostgreSQL, with unique short links, click tracking, and redirects. [Live demo](https://shortly-production-49404ba6.up.railway.app/) |
 | [Post Service](https://github.com/N1kh1lKumar/Post-Service) | A REST API for CRUD operations backed by PostgreSQL, with documented endpoints and Postman testing |
-| [DSA using C++](https://github.com/N1kh1lKumar/DSA-USING-CPP-COLLEGE-) | Structured implementations of arrays, linked lists, trees, graphs, recursion, sorting, greedy algorithms, and dynamic programming |
 | [Cybersecurity Toolkit](https://github.com/N1kh1lKumar/CyberSecurity_toolkit) | A C++ toolkit for password analysis, secure password generation, classical ciphers, and encryption history |
 
-More projects: [CGPA Calculator](https://github.com/N1kh1lKumar/CGPA-calculator) ·
+More projects: [DSA using C++](https://github.com/N1kh1lKumar/DSA-USING-CPP-COLLEGE-) ·
+[CGPA Calculator](https://github.com/N1kh1lKumar/CGPA-calculator) ·
 [Sudoku Solver](https://github.com/N1kh1lKumar/Sudoku_Solver) ·
 [Banking System](https://github.com/N1kh1lKumar/Banking-System_Management) ·
 [Competitive Programming Journey](https://github.com/N1kh1lKumar/Competitive-Programming-journey)
